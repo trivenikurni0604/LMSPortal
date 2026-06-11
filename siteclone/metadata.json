@@ -1,0 +1,6 @@
+{
+  "name": "Ashwini K Training Academy",
+  "description": "A premium, professional training academy platform for Automation Testing, featuring interactive public course search, an student portal dashboard, and an administrative control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
